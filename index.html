@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vida Gatuna</title>
+  <meta name="description" content="Sitio web sobre gatos, sus cuidados, curiosidades y convivencia.">
+  <link rel="icon" type="image/png" href="media/favicon.png">
+  <link rel="apple-touch-icon" href="media/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="index.html">
+        <img src="media/logo.png" alt="Logo de Vida Gatuna" width="44" height="44">
+        <span>Vida Gatuna</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="cuidados.html">Cuidados</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="#bienestar">Bienestar</a></li>
+        <li><a href="#participa">Participa</a></li>
+        <li><a href="#mas">Más</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero shell">
+      <div class="hero-copy">
+        <p class="kicker">Gatos · cuidado y convivencia</p>
+        <h1 id="tituloPrincipal">Un espacio para conocer mejor a los gatos y comprender sus necesidades</h1>
+        <p class="lead">
+          Los gatos tienen hábitos muy particulares: observan, descansan, exploran y juegan a su ritmo.
+          Comprender su lenguaje, sus rutinas y sus cuidados básicos ayuda a ofrecerles un entorno seguro y tranquilo.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#bienestar">Empezar a leer</a>
+          <a class="btn soft" href="galeria.html">Ver imágenes</a>
+          <button class="btn ghost" id="btnColor" type="button">Cambiar estilo</button>
+        </div>
+      </div>
+
+      <figure class="hero-visual card">
+        <img id="fotoPrincipal" src="media/imagen-1.jpg" alt="Imagen principal de un gato">
+        <figcaption id="textoFoto">Los gatos necesitan descanso, juego, alimentación adecuada y espacios seguros.</figcaption>
+      </figure>
+    </section>
+  </header>
+
+  <main>
+    <section class="shell section-panel" id="bienestar">
+      <div class="section-heading">
+        <p class="kicker">Convivencia</p>
+        <h2>Señales y comportamientos que conviene reconocer</h2>
+        <p>
+          Su estado de ánimo puede reflejarse en la cola, las orejas, la postura y la forma en que se acerca a las personas.
+          Observar esas señales ayuda a saber si se siente relajado, curioso, incómodo o necesita tranquilidad.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon">🐾</span>
+          <h3>Lenguaje corporal</h3>
+          <p>La cola y las orejas suelen mostrar mucho sobre cómo se siente y qué tan cómodo está.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">🛏️</span>
+          <h3>Descanso</h3>
+          <p>Los gatos duermen varias horas al día y valoran los lugares altos, suaves y silenciosos.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">🎾</span>
+          <h3>Juego</h3>
+          <p>La actividad corta y frecuente mejora su bienestar y reduce el aburrimiento.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell split-layout">
+      <article class="content-card">
+        <p class="kicker">Curiosidades</p>
+        <h2>Costumbres que hacen únicos a los gatos</h2>
+        <p>
+          Muchos amasan con sus patas cuando están cómodos, buscan rincones para observar y ronronean en momentos de tranquilidad.
+          También valoran las rutinas estables y los lugares donde pueden sentirse protegidos.
+        </p>
+        <ul class="styled-list">
+          <li>Les gusta explorar nuevos olores y texturas.</li>
+          <li>Alternan con facilidad entre el juego y el descanso.</li>
+          <li>Se sienten más tranquilos cuando su entorno es predecible.</li>
+          <li>Un arenero limpio influye mucho en su conducta diaria.</li>
+        </ul>
+      </article>
+
+      <aside class="interactive-box card">
+        <p class="kicker">Explora</p>
+        <h3>Prueba los cambios</h3>
+        <p id="fraseDinamica">Haz clic para cambiar el texto y la imagen principal del sitio.</p>
+        <div class="button-stack">
+          <button class="btn outline" id="btnTexto" type="button">Cambiar texto</button>
+          <button class="btn outline" id="btnImagen" type="button">Cambiar imagen</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="shell section-panel soft-panel">
+      <div class="section-heading compact">
+        <p class="kicker">Imágenes</p>
+        <h2>Momentos cotidianos en la vida de un gato</h2>
+      </div>
+      <div class="mosaic-grid">
+        <figure class="mosaic large">
+          <img src="media/imagen-2.jpg" alt="Gato jugando">
+          <figcaption>Juego y estimulación</figcaption>
+        </figure>
+        <figure class="mosaic">
+          <img src="media/imagen-3.jpg" alt="Gato descansando">
+          <figcaption>Descanso</figcaption>
+        </figure>
+        <figure class="mosaic">
+          <img src="media/imagen-4.jpg" alt="Gato explorando su entorno">
+          <figcaption>Exploración</figcaption>
+        </figure>
+        <figure class="mosaic">
+          <img src="media/imagen-5.jpg" alt="Gato en un momento de alimentación">
+          <figcaption>Alimentación</figcaption>
+        </figure>
+        <figure class="mosaic">
+          <img src="media/imagen-6.jpg" alt="Gato en un espacio seguro">
+          <figcaption>Bienestar</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell split-layout align-start">
+      <article class="content-card">
+        <p class="kicker">Cuidados</p>
+        <h2>Hábitos sencillos que favorecen su bienestar</h2>
+        <p>
+          Un gato necesita agua limpia, alimento adecuado, arenero higiénico, juego y un lugar donde descansar con calma.
+          Estas pequeñas rutinas ayudan a mantener una convivencia más ordenada y a detectar cambios importantes.
+        </p>
+      </article>
+
+      <div class="table-card card" role="region" aria-label="Tabla de cuidados para gatos" tabindex="0">
+        <table>
+          <caption>Cuidados esenciales</caption>
+          <thead>
+            <tr>
+              <th>Área</th>
+              <th>Qué hacer</th>
+              <th>Frecuencia</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Alimentación</td>
+              <td>Dar alimento apropiado según su edad y controlar las porciones.</td>
+              <td>Diaria</td>
+            </tr>
+            <tr>
+              <td>Agua</td>
+              <td>Renovar el agua y mantener limpio el recipiente.</td>
+              <td>Diaria</td>
+            </tr>
+            <tr>
+              <td>Arenero</td>
+              <td>Retirar residuos y mantener una zona tranquila.</td>
+              <td>Diaria</td>
+            </tr>
+            <tr>
+              <td>Juego</td>
+              <td>Realizar sesiones cortas con juguetes seguros.</td>
+              <td>Diaria</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="shell form-wrap" id="participa">
+      <div class="section-heading left">
+        <p class="kicker">Participa</p>
+        <h2>Cuéntame un poco sobre tu gato</h2>
+        <p>
+          Completa esta parte con información básica y el sitio generará una orientación breve según tus respuestas.
+        </p>
+      </div>
+
+      <form class="cat-form card" id="catForm">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ejemplo: Luna" required>
+        </div>
+        <div class="field">
+          <label for="edad">Edad del gato</label>
+          <input type="number" id="edad" name="edad" min="0" max="30" placeholder="Ejemplo: 2" required>
+        </div>
+        <div class="field full">
+          <label for="tipo">Tema que más te interesa</label>
+          <select id="tipo" name="tipo" required>
+            <option value="">Selecciona una opción</option>
+            <option value="alimentación">Alimentación</option>
+            <option value="juego">Juego</option>
+            <option value="salud">Salud</option>
+            <option value="comportamiento">Comportamiento</option>
+          </select>
+        </div>
+
+        <fieldset class="full">
+          <legend>Actividad más frecuente</legend>
+          <div class="option-grid">
+            <label><input type="radio" name="actividad" value="dormir" required> Dormir</label>
+            <label><input type="radio" name="actividad" value="jugar"> Jugar</label>
+            <label><input type="radio" name="actividad" value="explorar"> Explorar</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="full">
+          <legend>Cuidados que ya realizas</legend>
+          <div class="option-grid checks">
+            <label><input type="checkbox" name="cuidado" value="agua"> Agua limpia</label>
+            <label><input type="checkbox" name="cuidado" value="arenero"> Arenero limpio</label>
+            <label><input type="checkbox" name="cuidado" value="juguetes"> Juguetes</label>
+            <label><input type="checkbox" name="cuidado" value="veterinario"> Control veterinario</label>
+          </div>
+        </fieldset>
+
+        <div class="field full">
+          <label for="energia">Nivel de energía</label>
+          <input type="range" id="energia" name="energia" min="1" max="10" value="5">
+        </div>
+
+        <div class="field full">
+          <label for="mensaje">Comentario</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe una observación sobre tu gato"></textarea>
+        </div>
+
+        <button class="btn primary full" type="submit">Enviar</button>
+        <p class="form-result full" id="resultadoFormulario" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="shell section-panel" id="mas">
+      <div class="section-heading compact">
+        <p class="kicker">Más sobre gatos</p>
+        <h2>Para seguir explorando</h2>
+      </div>
+
+      <div class="resource-grid">
+        <article class="media-card card">
+          <img src="media/imagen-6.jpg" alt="Imagen de apoyo para el audio">
+          <div>
+            <h3>Escucha esta explicación</h3>
+            <p>Este audio puede acompañar el contenido del sitio y explicar de forma breve algunos cuidados básicos.</p>
+            <audio controls src="media/audio-alumno.wav">
+              Tu navegador no soporta el elemento de audio.
+            </audio>
+          </div>
+        </article>
+
+        <article class="link-card card">
+          <h3>Páginas recomendadas</h3>
+          <ul class="external-list">
+            <li><a href="https://www.purina.es/encuentra-mascota/articulos/gato/comportamiento/curiosidades/curiosidades-sobre-gatos" target="_blank" rel="noopener">Curiosidades sobre gatos</a></li>
+            <li><a href="https://www.anicura.es/consejos-de-salud/gato/" target="_blank" rel="noopener">Consejos de salud felina</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <p>Vida Gatuna · Sitio web sobre cuidado y convivencia felina.</p>
+      <a href="#inicio">Volver arriba</a>
+    </div>
+  </footer>
+</body>
+</html>
